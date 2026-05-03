@@ -1,0 +1,6 @@
+AcmeCorp is a SaaS company based in New York.
+
+The CEO is Sarah Johnson.
+The CTO is David Lee.
+
+The company provides analytics solutions.

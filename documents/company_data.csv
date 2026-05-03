@@ -1,0 +1,11 @@
+id,department,question,answer,source
+1,HR,What is the leave policy?,Employees are entitled to 20 paid leaves per year.,HR_policy.pdf
+2,HR,What is the work from home policy?,Employees can work remotely 2 days per week.,HR_policy.pdf
+3,Finance,What is the reimbursement policy?,Employees can claim travel expenses within 30 days.,Finance_doc.pdf
+4,Finance,When are salaries credited?,Salaries are credited on the last working day of the month.,Finance_doc.pdf
+5,Tech,Who is the CTO?,The CTO is David Lee.,company.txt
+6,Management,Who is the CEO?,The CEO is Sarah Johnson.,company.txt
+7,Tech,What does the company do?,The company provides analytics solutions.,company.txt
+8,IT,How to reset password?,Use the internal portal to reset your password.,IT_guide.pdf
+9,IT,What is VPN access?,VPN is required to access internal systems remotely.,IT_guide.pdf
+10,HR,What are working hours?,Standard working hours are 9 AM to 5 PM.,HR_policy.pdf
